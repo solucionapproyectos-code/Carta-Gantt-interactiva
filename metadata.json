@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Gantt Chart Generator",
+  "description": "An interactive Gantt chart application for project management, allowing users to visualize project timelines, manage tasks and stages, apply filters, and export the chart as a PNG image or PDF document.",
+  "requestFramePermissions": []
+}
